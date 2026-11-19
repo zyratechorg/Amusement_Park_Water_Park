@@ -1,0 +1,514 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets &amp; Passes &mdash; AQUAVISTA PARK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- CLEAN GLOBAL NAVBAR (1 MAIN CTA) -->
+  <nav class="navbar navbar-expand-xl aquavista-navbar">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-icon-wrap" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13.5A7 7 0 0 1 19 13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M12 6.5V4.5M7.2 8.5L5.8 7.1M16.8 8.5L18.2 7.1" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M2.5 16.5C5.2 14.3 7.8 18.7 10.5 16.5C13.2 14.3 15.8 18.7 18.5 16.5C20 15.3 21 15.8 21.5 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4.5 20C6.8 18.4 9.2 21.6 11.5 20C13.8 18.4 16.2 21.6 19.5 20" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>AQUAVISTA <span class="text-aqua">PARK</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="rides.html">Rides</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tickets.html">Tickets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+          <button type="button" class="nav-icon-btn" data-rtl-toggle aria-label="Toggle RTL / LTR" title="Toggle RTL / LTR"><i class="bi bi-arrow-left-right"></i></button>
+          <button type="button" class="nav-icon-btn" data-theme-toggle aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <a href="dashboard.html" class="nav-icon-btn" aria-label="Visitor Dashboard" title="Visitor Dashboard">
+            <i class="bi bi-grid-1x2-fill"></i>
+          </a>
+          <a href="login.html" class="btn btn-aqua btn-sm px-3 py-2">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="page-hero-compact">
+    <div class="container text-center">
+      <span class="section-eyebrow"><i class="bi bi-ticket-perforated-fill"></i> Park Passes</span>
+      <h1 class="display-4 fw-bold mb-3">Tickets &amp; <span class="accent-highlight">Group Packages</span></h1>
+      <p class="lead text-white-50 mx-auto mb-0" style="max-width: 640px;">
+        Choose your single-day pass, water resort entry, or all-access adventure bundle. Select your ideal pass for a full day of rides and water fun.
+      </p>
+    </div>
+  </header>
+
+  <!-- TICKET PACKAGES -->
+  <section id="passes" class="section-pad">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="ticket-split-card">
+            <div class="ticket-split-top">
+              <span class="badge bg-aqua mb-2">Amusement Rides</span>
+              <h2 class="h4 text-white mb-1">Day Pass</h2>
+              <p class="small text-white-50 mb-3">Full-day entry to theme park coasters &amp; family zones.</p>
+              <div class="ticket-price-tag">$49 <small class="fs-6 fw-normal text-white-50">/ guest</small></div>
+            </div>
+            <div class="ticket-split-body">
+              <ul class="ticket-perks flex-grow-1">
+                <li><i class="bi bi-check-circle-fill"></i> Unlimited Roller Coasters &amp; Thrill Rides</li>
+                <li><i class="bi bi-check-circle-fill"></i> Family Rides &amp; Carousel Access</li>
+                <li><i class="bi bi-check-circle-fill"></i> Evening Light Show Entry</li>
+              </ul>
+              <button type="button" class="btn btn-aqua w-100 justify-content-center" data-book-ticket="Day Pass" data-book-price="49">Book Day Pass</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="ticket-split-card is-featured">
+            <div class="ticket-split-top featured-pass">
+              <span class="badge bg-white text-dark mb-2">Most Popular</span>
+              <h2 class="h4 text-white mb-1">All-Access Adventure Pass</h2>
+              <p class="small text-white-50 mb-3">Combined access to both Amusement Park &amp; Water Resort.</p>
+              <div class="ticket-price-tag">$79 <small class="fs-6 fw-normal text-white-50">/ guest</small></div>
+            </div>
+            <div class="ticket-split-body">
+              <ul class="ticket-perks flex-grow-1">
+                <li><i class="bi bi-check-circle-fill"></i> Both Theme Park &amp; Water Park Entry</li>
+                <li><i class="bi bi-check-circle-fill"></i> Priority Ride Lane Access</li>
+                <li><i class="bi bi-check-circle-fill"></i> Complimentary Digital Locker Access</li>
+              </ul>
+              <button type="button" class="btn btn-aqua w-100 justify-content-center" data-book-ticket="All-Access Adventure Pass" data-book-price="79">Book All-Access</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="ticket-split-card">
+            <div class="ticket-split-top">
+              <span class="badge bg-aqua mb-2">Splash Resort</span>
+              <h2 class="h4 text-white mb-1">Water Park Pass</h2>
+              <p class="small text-white-50 mb-3">Unlimited splashes across slides, wave pools &amp; lazy river.</p>
+              <div class="ticket-price-tag">$45 <small class="fs-6 fw-normal text-white-50">/ guest</small></div>
+            </div>
+            <div class="ticket-split-body">
+              <ul class="ticket-perks flex-grow-1">
+                <li><i class="bi bi-check-circle-fill"></i> Giant Slides &amp; Multi-Lane Racers</li>
+                <li><i class="bi bi-check-circle-fill"></i> Wave Pool &amp; Tropical Lazy River</li>
+                <li><i class="bi bi-check-circle-fill"></i> Kids Splash Playground Access</li>
+              </ul>
+              <button type="button" class="btn btn-aqua w-100 justify-content-center" data-book-ticket="Water Park Pass" data-book-price="45">Book Water Pass</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN YOUR VISIT (SPLIT STEP STUDIO + QUICK PLANNER) -->
+  <section id="plan-visit" class="section-pad bg-surface-alt">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal-on-scroll">
+        <div class="col-lg-5">
+          <span class="section-eyebrow"><i class="bi bi-calendar2-week"></i> Plan Your Visit</span>
+          <h2 class="section-title mb-4">Four Easy Steps to <span class="accent-highlight">Your Visit</span></h2>
+
+          <div class="d-flex flex-column gap-3">
+            <div class="p-3 rounded-4 border shadow-sm d-flex align-items-center gap-3" style="background: var(--bg-surface); border-inline-start: 4px solid var(--aqua) !important;">
+              <span class="badge bg-aqua rounded-circle d-grid flex-shrink-0" style="width: 38px; height: 38px; place-items: center;">01</span>
+              <div>
+                <h3 class="h6 mb-0">Select Your Date</h3>
+                <small class="text-muted-custom">Pick your preferred weekday or weekend getaway.</small>
+              </div>
+            </div>
+            <div class="p-3 rounded-4 border shadow-sm d-flex align-items-center gap-3" style="background: var(--bg-surface); border-inline-start: 4px solid var(--aqua) !important;">
+              <span class="badge bg-aqua rounded-circle d-grid flex-shrink-0" style="width: 38px; height: 38px; place-items: center;">02</span>
+              <div>
+                <h3 class="h6 mb-0">Choose Your Tickets</h3>
+                <small class="text-muted-custom">Pick Day Pass, Water Park, or All-Access.</small>
+              </div>
+            </div>
+            <div class="p-3 rounded-4 border shadow-sm d-flex align-items-center gap-3" style="background: var(--bg-surface); border-inline-start: 4px solid var(--aqua) !important;">
+              <span class="badge bg-aqua rounded-circle d-grid flex-shrink-0" style="width: 38px; height: 38px; place-items: center;">03</span>
+              <div>
+                <h3 class="h6 mb-0">Add Visitors</h3>
+                <small class="text-muted-custom">Set guest count for family or friends.</small>
+              </div>
+            </div>
+            <div class="p-3 rounded-4 border shadow-sm d-flex align-items-center gap-3" style="background: var(--bg-surface); border-inline-start: 4px solid var(--aqua) !important;">
+              <span class="badge bg-aqua rounded-circle d-grid flex-shrink-0" style="width: 38px; height: 38px; place-items: center;">04</span>
+              <div>
+                <h3 class="h6 mb-0">Confirm Your Booking</h3>
+                <small class="text-muted-custom">Receive an instant digital reservation summary.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="rounded-4 overflow-hidden shadow-lg" style="background: var(--bg-surface); border: 2px solid rgba(19, 184, 213, 0.35);">
+            <div class="p-4 d-flex justify-content-between align-items-center flex-wrap gap-2" style="background: var(--navy); color: #FFFFFF;">
+              <div>
+                <h3 class="h4 text-white mb-0">Quick Visit Planner</h3>
+                <small class="text-white-50">Instant pass estimate &amp; reservation preview</small>
+              </div>
+              <span id="plannerLiveEstimate" class="badge bg-aqua rounded-pill px-3 py-2 fs-6">Total: $98</span>
+            </div>
+
+            <form id="planVisitForm" class="p-4 p-md-5 row g-3">
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Visit Date</label>
+                <input type="date" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Visitors</label>
+                <input type="number" id="plannerQtyInput" class="form-control" value="2" min="1" max="25" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-semibold">Pass Type</label>
+                <select id="plannerPassSelect" class="form-select" required>
+                  <option value="49">Day Pass ($49 / guest)</option>
+                  <option value="45">Water Park Pass ($45 / guest)</option>
+                  <option value="79">All-Access Adventure ($79 / guest)</option>
+                </select>
+              </div>
+              <div class="col-12 pt-2">
+                <button type="submit" class="btn btn-aqua w-100 justify-content-center py-2">
+                  Confirm Visit Plan <i class="bi bi-check2-circle ms-1"></i>
+                </button>
+              </div>
+              <div class="col-12 text-center">
+                <small class="text-muted-custom"><i class="bi bi-qr-code-scan text-aqua me-1"></i> Instant digital gate entry &bull; Open daily 9:00 AM &ndash; 10:00 PM</small>
+              </div>
+              <div id="planVisitAlert" class="col-12 d-none">
+                <div class="alert alert-info mb-0">Your visit plan has been prepared! Proceed to Dashboard to manage your passes.</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GROUP VISITS -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="rounded-4 overflow-hidden shadow-lg" style="height: 360px; border: 2px solid rgba(19, 184, 213, 0.3);">
+            <img src="assets/images/13.jpg" alt="Group visit at AQUAVISTA PARK" class="w-100 h-100" style="object-fit: cover;">
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <span class="section-eyebrow"><i class="bi bi-people-fill"></i> Group Visits</span>
+          <h2 class="section-title">School Trips, Birthdays &amp; <span class="accent-highlight">Team Outings</span></h2>
+          <p class="text-muted-custom mb-4">
+            Reserve custom group packages for 10+ visitors with dedicated check-in and dining options.
+          </p>
+          <ul class="list-unstyled text-muted-custom mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Dedicated Group Entry Gate &amp; Wristbands</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Reserved Shaded Dining &amp; Cabana Zones</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Custom Ride &amp; Water Park Schedule</li>
+          </ul>
+          <a href="dashboard.html#group-booking" class="btn btn-aqua">Request Group Visit <i class="bi bi-arrow-right rtl-flip"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIQUE SECTION 01 &mdash; PASS COMPARISON MATRIX -->
+  <section id="pass-comparison" class="section-pad bg-surface-alt">
+    <div class="container">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <span class="section-eyebrow"><i class="bi bi-check2-all"></i> Compare Passes</span>
+        <h2 class="section-title">What&rsquo;s Included in <span class="accent-highlight">Every Pass</span></h2>
+      </div>
+
+      <div class="pass-compare-wrap table-responsive reveal-on-scroll">
+        <table class="table pass-compare-table mb-0 text-center">
+          <thead>
+            <tr>
+              <th class="text-start">Park Experience</th>
+              <th>Day Pass ($49)</th>
+              <th>Water Pass ($45)</th>
+              <th>All-Access ($79)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-start">35+ Theme Park Coasters &amp; Rides</td>
+              <td><i class="bi bi-check-circle-fill text-aqua"></i></td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td class="highlight-col"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+            <tr>
+              <td class="text-start">Wave Pool &amp; Tropical Lazy River</td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td><i class="bi bi-check-circle-fill text-aqua"></i></td>
+              <td class="highlight-col"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+            <tr>
+              <td class="text-start">Multi-Lane Racing Water Slides</td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td><i class="bi bi-check-circle-fill text-aqua"></i></td>
+              <td class="highlight-col"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+            <tr>
+              <td class="text-start">Evening Light Show &amp; Night Carousel</td>
+              <td><i class="bi bi-check-circle-fill text-aqua"></i></td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td class="highlight-col"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+            <tr>
+              <td class="text-start">Priority Boarding Lanes</td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td><i class="bi bi-dash text-muted-custom"></i></td>
+              <td class="highlight-col"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+            <tr>
+              <td class="text-start border-0">Complimentary Digital Wristband Locker</td>
+              <td class="border-0"><i class="bi bi-dash text-muted-custom"></i></td>
+              <td class="border-0"><i class="bi bi-dash text-muted-custom"></i></td>
+              <td class="highlight-col border-0"><i class="bi bi-check-circle-fill text-aqua"></i></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIQUE SECTION 02 &mdash; CABANA & VIP ADD-ONS -->
+  <section id="vip-addons" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal-on-scroll">
+        <div class="col-lg-5">
+          <div class="rounded-4 overflow-hidden shadow-lg mb-4" style="height: 290px; border: 2px solid rgba(19, 184, 213, 0.3);">
+            <img src="assets/images/67.jpg" alt="Lakeside cabanas and outdoor family dining" class="w-100 h-100" style="object-fit: cover;">
+          </div>
+          <span class="section-eyebrow"><i class="bi bi-stars"></i> Resort Upgrades</span>
+          <h2 class="section-title">Customize With <span class="accent-highlight">VIP Add-Ons</span></h2>
+          <p class="text-muted-custom mb-3">Tap any upgrade on the right to calculate optional resort extras for your day.</p>
+          <span id="addonTotalBadge" class="badge bg-aqua rounded-pill px-3 py-2 fs-6">0 Selected (+$0)</span>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="row g-3 align-items-stretch">
+            <div class="col-sm-6">
+              <div class="addon-toggle-card is-selected" data-addon-price="65">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="addon-icon-circle"><i class="bi bi-house-heart-fill"></i></span>
+                    <span class="badge bg-aqua rounded-pill addon-status">Added</span>
+                  </div>
+                  <h3 class="h5 mb-1">Poolside Family Cabana</h3>
+                  <p class="small text-muted-custom mb-3">Private shaded lounge with towel service &amp; cooler.</p>
+                </div>
+                <strong class="text-aqua">+$65 / day</strong>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="addon-toggle-card" data-addon-price="25">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="addon-icon-circle"><i class="bi bi-cup-straw"></i></span>
+                    <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                  </div>
+                  <h3 class="h5 mb-1">All-Day Dining Band</h3>
+                  <p class="small text-muted-custom mb-3">Meals and cold drinks across all park plazas.</p>
+                </div>
+                <strong class="text-aqua">+$25 / guest</strong>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="addon-toggle-card" data-addon-price="19">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="addon-icon-circle"><i class="bi bi-camera-fill"></i></span>
+                    <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                  </div>
+                  <h3 class="h5 mb-1">Digital Photo Pass</h3>
+                  <p class="small text-muted-custom mb-3">Instant downloads from all coaster &amp; splash cams.</p>
+                </div>
+                <strong class="text-aqua">+$19 / group</strong>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="addon-toggle-card" data-addon-price="12">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="addon-icon-circle"><i class="bi bi-lock-fill"></i></span>
+                    <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                  </div>
+                  <h3 class="h5 mb-1">Jumbo Locker Bundle</h3>
+                  <p class="small text-muted-custom mb-3">Unlimited wristband access across both parks.</p>
+                </div>
+                <strong class="text-aqua">+$12 / day</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA BANNER -->
+  <section class="final-cta-banner">
+    <img src="assets/images/22.png" alt="AQUAVISTA PARK Ferris wheel at golden sunset" class="cta-bg-img">
+    <div class="final-cta-overlay"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="col-lg-7">
+        <span class="section-eyebrow"><i class="bi bi-ticket-perforated-fill"></i> Ready to Visit?</span>
+        <h2 class="display-4 text-white mb-3">Lock In Your Adventure Passes Today</h2>
+        <p class="lead text-white-50 mb-4">Manage your passes anytime inside your Visitor Dashboard or explore our 35+ rides.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#passes" class="btn btn-aqua btn-lg">Choose a Pass <i class="bi bi-arrow-up"></i></a>
+          <a href="dashboard.html" class="btn btn-outline-glass btn-lg">Open Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer-contact" class="aquavista-footer">
+    <div class="container">
+      <div class="row g-4 pb-5 border-bottom border-secondary-subtle">
+        <div class="col-lg-4">
+          <a class="brand-logo mb-3" href="index.html">
+            <span class="brand-icon-wrap" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13.5A7 7 0 0 1 19 13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M12 6.5V4.5M7.2 8.5L5.8 7.1M16.8 8.5L18.2 7.1" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M2.5 16.5C5.2 14.3 7.8 18.7 10.5 16.5C13.2 14.3 15.8 18.7 18.5 16.5C20 15.3 21 15.8 21.5 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4.5 20C6.8 18.4 9.2 21.6 11.5 20C13.8 18.4 16.2 21.6 19.5 20" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+            <span>AQUAVISTA <span class="text-aqua">PARK</span></span>
+          </a>
+          <p class="small text-secondary mb-3">
+            An international amusement park and tropical water resort uniting world-class coasters, family rides, and aquatic adventures.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-pill" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-pill" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-pill" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-pill" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h5">Quick Links</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="tickets.html">Tickets &amp; Passes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h5">Attractions</h3>
+          <ul class="list-unstyled">
+            <li><a href="rides.html">All Rides &amp; Slides</a></li>
+            <li><a href="index.html#featured-attractions">Thunder Coaster</a></li>
+            <li><a href="index.html#water-park">Aqua Tornado</a></li>
+            <li><a href="index.html#thrill-rides">Stratosphere Drop</a></li>
+            <li><a href="dashboard.html">Visitor Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h3 class="h5">Visitor Info &amp; Newsletter</h3>
+          <p class="small text-secondary mb-2"><i class="bi bi-geo-alt text-aqua me-1"></i> 100 Ocean Crest Blvd, Marina Bay</p>
+          <p class="small text-secondary mb-3"><i class="bi bi-envelope text-aqua me-1"></i> hello@aquavistapark.example</p>
+          <form class="footer-newsletter-form d-flex gap-2">
+            <input type="email" class="form-control form-control-sm" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-aqua btn-sm px-3">Join</button>
+          </form>
+          <small class="text-aqua d-none newsletter-feedback mt-2 d-block"></small>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center pt-4 small text-secondary gap-2">
+        <span>&copy; 2026 AQUAVISTA PARK. All rights reserved.</span>
+        <span>AQUAVISTA PARK &bull; Amusement &amp; Water Resort</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING SUMMARY MODAL -->
+  <div class="modal fade" id="ticketBookingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0" style="background: var(--bg-surface); color: var(--text-primary);">
+        <div class="modal-header border-bottom border-secondary-subtle">
+          <h3 class="modal-title h5 fw-bold">Booking Summary</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="ticketBookingForm">
+          <div class="modal-body p-4">
+            <input type="hidden" id="bookingUnitPrice" value="49">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Selected Ticket Package</label>
+              <input type="text" id="bookingTicketType" class="form-control" readonly>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="bookingQuantity" class="form-label fw-semibold">Visitors</label>
+                <input type="number" id="bookingQuantity" class="form-control" value="2" min="1" max="20" required>
+              </div>
+              <div class="col-6">
+                <label for="bookingDate" class="form-label fw-semibold">Visit Date</label>
+                <input type="date" id="bookingDate" class="form-control" required>
+              </div>
+            </div>
+            <div class="p-3 rounded-3 d-flex justify-content-between align-items-center" style="background: var(--bg-surface-alt);">
+              <span class="fw-semibold">Estimated Total:</span>
+              <strong id="bookingTotalEstimate" class="text-aqua fs-5">$98</strong>
+            </div>
+            <div id="bookingConfirmAlert" class="alert alert-info mt-3 d-none mb-0">
+              Reservation added! View it in your <a href="dashboard.html" class="fw-bold">Visitor Dashboard</a>.
+            </div>
+          </div>
+          <div class="modal-footer border-0 pt-0 px-4 pb-4">
+            <button type="button" class="btn btn-outline-navy" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-aqua">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,555 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rides &amp; Attractions &mdash; AQUAVISTA PARK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- CLEAN GLOBAL NAVBAR (1 MAIN CTA) -->
+  <nav class="navbar navbar-expand-xl aquavista-navbar">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-icon-wrap" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13.5A7 7 0 0 1 19 13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M12 6.5V4.5M7.2 8.5L5.8 7.1M16.8 8.5L18.2 7.1" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M2.5 16.5C5.2 14.3 7.8 18.7 10.5 16.5C13.2 14.3 15.8 18.7 18.5 16.5C20 15.3 21 15.8 21.5 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4.5 20C6.8 18.4 9.2 21.6 11.5 20C13.8 18.4 16.2 21.6 19.5 20" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>AQUAVISTA <span class="text-aqua">PARK</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="rides.html">Rides</a></li>
+          <li class="nav-item"><a class="nav-link" href="tickets.html">Tickets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-xl-0">
+          <button type="button" class="nav-icon-btn" data-rtl-toggle aria-label="Toggle RTL / LTR" title="Toggle RTL / LTR"><i class="bi bi-arrow-left-right"></i></button>
+          <button type="button" class="nav-icon-btn" data-theme-toggle aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <a href="dashboard.html" class="nav-icon-btn" aria-label="Visitor Dashboard" title="Visitor Dashboard">
+            <i class="bi bi-grid-1x2-fill"></i>
+          </a>
+          <a href="login.html" class="btn btn-aqua btn-sm px-3 py-2">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="page-hero-compact">
+    <div class="container text-center">
+      <span class="section-eyebrow"><i class="bi bi-lightning-fill"></i> 35+ Attractions</span>
+      <h1 class="display-4 fw-bold mb-3">Rides &amp; <span class="accent-highlight">Water Adventures</span></h1>
+      <p class="lead text-white-50 mx-auto mb-0" style="max-width: 640px;">
+        Filter by thrill level, water slides, family zones, or evening entertainment. Click any card for ride requirements.
+      </p>
+    </div>
+  </header>
+
+  <!-- FILTERABLE RIDES GRID -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+        <button type="button" class="filter-pill-btn active" data-ride-filter="all">All Rides</button>
+        <button type="button" class="filter-pill-btn" data-ride-filter="thrill">Thrill Coasters</button>
+        <button type="button" class="filter-pill-btn" data-ride-filter="water">Water Park</button>
+        <button type="button" class="filter-pill-btn" data-ride-filter="family">Family &amp; Kids</button>
+        <button type="button" class="filter-pill-btn" data-ride-filter="night">Night Lights</button>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4" data-ride-category="thrill">
+          <div class="ride-catalog-card" data-title="Thunder Coaster" data-category="Thrill Coaster" data-desc="Towering steel loops, banked curves, and exhilarating high-speed drops." data-img="assets/images/25.png" data-stats="Min Height: 135cm &bull; Thrill Level: Extreme">
+            <img src="assets/images/25.png" alt="Thunder Coaster">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Thrill Coaster</span>
+              <h2 class="h4 fw-bold">Thunder Coaster</h2>
+              <p class="small text-muted-custom mb-3">High-speed loops and panoramic skyline drops.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="water">
+          <div class="ride-catalog-card" data-title="Aqua Tornado" data-category="Water Park" data-desc="Multi-lane racing tubes and swirling aqua funnels into a crystal splash pool." data-img="assets/images/58.jpg" data-stats="Min Height: 115cm &bull; Water Slide">
+            <img src="assets/images/58.jpg" alt="Aqua Tornado">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Water Park</span>
+              <h2 class="h4 fw-bold">Aqua Tornado</h2>
+              <p class="small text-muted-custom mb-3">Colorful multi-lane water chutes and vortex slides.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="thrill">
+          <div class="ride-catalog-card" data-title="Stratosphere Drop" data-category="Thrill Tower" data-desc="Ascend above the palm canopy before experiencing a crisp magnetic freefall." data-img="assets/images/49.jpg" data-stats="Min Height: 130cm &bull; Freefall Tower">
+            <img src="assets/images/49.jpg" alt="Stratosphere Drop">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Thrill Tower</span>
+              <h2 class="h4 fw-bold">Stratosphere Drop</h2>
+              <p class="small text-muted-custom mb-3">Cloud-high vertical tower with dramatic freefall.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="water">
+          <div class="ride-catalog-card" data-title="Ocean Wave Pool" data-category="Water Park" data-desc="Rhythmic artificial surf swells surrounded by shaded loungers and cabanas." data-img="assets/images/59.jpg" data-stats="All Ages &bull; Lifejackets Available">
+            <img src="assets/images/59.jpg" alt="Ocean Wave Pool">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Water Park</span>
+              <h2 class="h4 fw-bold">Ocean Wave Pool</h2>
+              <p class="small text-muted-custom mb-3">Rolling tropical waves for swimmers and families.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="family">
+          <div class="ride-catalog-card" data-title="Teacup Spinners" data-category="Family & Kids" data-desc="Classic colorful spinning teacups designed for shared family laughter." data-img="assets/images/16.png" data-stats="All Heights &bull; Family Zone">
+            <img src="assets/images/16.png" alt="Teacup Spinners">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Family &amp; Kids</span>
+              <h2 class="h4 fw-bold">Teacup Spinners</h2>
+              <p class="small text-muted-custom mb-3">Gentle spinning fun for parents and children.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="water">
+          <div class="ride-catalog-card" data-title="Splash Mountain" data-category="Water Coaster" data-desc="Coaster climb followed by a steep aquatic plunge into a massive spray wave." data-img="assets/images/28.jpg" data-stats="Min Height: 120cm &bull; Big Splash">
+            <img src="assets/images/28.jpg" alt="Splash Mountain">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Water Coaster</span>
+              <h2 class="h4 fw-bold">Splash Mountain</h2>
+              <p class="small text-muted-custom mb-3">High-speed water plunge with refreshing tidal spray.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="family">
+          <div class="ride-catalog-card" data-title="Kids Splash Bay" data-category="Family & Kids" data-desc="Tipping splash buckets, mini slides, and shallow water fountains." data-img="assets/images/57.jpg" data-stats="Ages 3â€“10 &bull; Supervised Splash Zone">
+            <img src="assets/images/57.jpg" alt="Kids Splash Bay">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Family &amp; Kids</span>
+              <h2 class="h4 fw-bold">Kids Splash Bay</h2>
+              <p class="small text-muted-custom mb-3">Safe, bright aquatic playground for younger explorers.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="night">
+          <div class="ride-catalog-card" data-title="Sky Wheel by Night" data-category="Night Lights" data-desc="Illuminated Ferris wheel overlooking the glowing boardwalk and coasters." data-img="assets/images/66.jpg" data-stats="All Heights &bull; Evening Hours">
+            <img src="assets/images/66.jpg" alt="Sky Wheel by Night">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Night Lights</span>
+              <h2 class="h4 fw-bold">Sky Wheel by Night</h2>
+              <p class="small text-muted-custom mb-3">360-degree illuminated views after sunset.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-ride-category="night">
+          <div class="ride-catalog-card" data-title="Grand Carousel Lights" data-category="Night Lights" data-desc="Classic hand-painted carousel glowing under warm festival lights." data-img="assets/images/50.jpg" data-stats="All Ages &bull; Evening Entertainment">
+            <img src="assets/images/50.jpg" alt="Grand Carousel Lights">
+            <div class="p-4 flex-grow-1 d-flex flex-column">
+              <span class="badge bg-aqua mb-2">Night Lights</span>
+              <h2 class="h4 fw-bold">Grand Carousel Lights</h2>
+              <p class="small text-muted-custom mb-3">Timeless evening centerpiece for the whole family.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIQUE SECTION 01 &mdash; INTERACTIVE HEIGHT & RIDE MATCHER -->
+  <section id="ride-finder" class="section-pad bg-surface-alt">
+    <div class="container">
+      <div class="row align-items-center g-5 reveal-on-scroll">
+        <div class="col-lg-5">
+          <span class="section-eyebrow"><i class="bi bi-rulers"></i> Height Matcher</span>
+          <h2 class="section-title">Check Which Rides <span class="accent-highlight">Unlock for You</span></h2>
+          <p class="text-muted-custom mb-4">
+            Slide to your height in centimeters to preview every attraction you can board today.
+          </p>
+          <div class="p-4 rounded-4 border shadow-sm" style="background: var(--bg-surface);">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <label for="visitorHeightSlider" class="small text-muted-custom">Selected Rider Height</label>
+              <strong id="visitorHeightReadout" class="text-aqua fs-5">125 cm</strong>
+            </div>
+            <input type="range" id="visitorHeightSlider" class="form-range" min="90" max="150" step="5" value="125">
+            <div class="d-flex justify-content-between small text-muted-custom mt-1 mb-3">
+              <span>90 cm</span>
+              <span>120 cm</span>
+              <span>150 cm</span>
+            </div>
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 pt-2 border-top border-secondary-subtle">
+              <div class="d-flex flex-wrap gap-1">
+                <button type="button" class="filter-pill-btn py-1 px-2 small" data-height-preset="100">Kids 100cm</button>
+                <button type="button" class="filter-pill-btn py-1 px-2 small" data-height-preset="120">Juniors 120cm</button>
+                <button type="button" class="filter-pill-btn py-1 px-2 small" data-height-preset="140">140cm+</button>
+              </div>
+              <small id="heightUnlockedSummary" class="fw-semibold text-aqua">4 / 6 Unlocked</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="p-3 rounded-4 border mb-3" style="background: var(--bg-surface);">
+            <div class="d-flex justify-content-between align-items-center small mb-2">
+              <span class="fw-semibold">Rider Clearance Progress</span>
+              <span id="heightProgressText" class="text-aqua fw-semibold">67% Park Access</span>
+            </div>
+            <div class="spec-meter-track">
+              <div id="heightProgressBar" class="spec-meter-fill" style="width: 67%; transition: width 0.35s ease;"></div>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="height-unlock-pill is-unlocked" data-min-height="90">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/57.jpg" alt="Kids Splash Bay" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Kids Splash Bay</h3><small class="text-muted-custom">Family &amp; Water</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Unlocked</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="height-unlock-pill is-unlocked" data-min-height="100">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/16.png" alt="Sky Wheel and Teacups" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Sky Wheel &amp; Teacups</h3><small class="text-muted-custom">All-Ages Classic</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Unlocked</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="height-unlock-pill is-unlocked" data-min-height="115">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/58.jpg" alt="Aqua Tornado" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Aqua Tornado</h3><small class="text-muted-custom">Multi-Lane Slides</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Unlocked</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="height-unlock-pill is-unlocked" data-min-height="120">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/28.jpg" alt="Splash Mountain" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Splash Mountain</h3><small class="text-muted-custom">Water Coaster</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Unlocked</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="height-unlock-pill" data-min-height="130">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/49.jpg" alt="Stratosphere Drop" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Stratosphere Drop</h3><small class="text-muted-custom">Freefall Tower</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Needs 130cm+</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="height-unlock-pill" data-min-height="135">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="assets/images/25.png" alt="Thunder Coaster" class="height-pill-thumb">
+                  <div><h3 class="h6 mb-0">Thunder Coaster</h3><small class="text-muted-custom">Extreme Steel Loops</small></div>
+                </div>
+                <span class="badge bg-aqua rounded-pill unlock-badge">Needs 135cm+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIQUE SECTION 02 &mdash; FLAGSHIP THRILL METER COMPARISON -->
+  <section id="ride-telemetry" class="section-pad">
+    <div class="container">
+      <div class="row align-items-stretch g-5 reveal-on-scroll">
+        <div class="col-lg-6">
+          <div class="position-relative rounded-4 overflow-hidden shadow-lg h-100" style="min-height: 380px; border: 2px solid rgba(19, 184, 213, 0.35);">
+            <img id="telemetryPreviewImg" src="assets/images/25.png" alt="Flagship ride preview" class="w-100 h-100" style="object-fit: cover; transition: transform 0.5s ease;">
+            <div class="position-absolute bottom-0 start-0 end-0 p-3" style="background: linear-gradient(to top, rgba(16, 36, 58, 0.92), transparent);">
+              <span id="telemetryPreviewBadge" class="badge bg-aqua rounded-pill px-3 py-2">Thunder Coaster &bull; 135cm+ &bull; Extreme Steel Loops</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <span class="section-eyebrow"><i class="bi bi-speedometer2"></i> Thrill &amp; Splash Meter</span>
+          <h2 class="section-title">Compare Our <span class="accent-highlight">Flagship Rides</span></h2>
+          <p class="text-muted-custom mb-4">Hover or click any ride card to inspect its intensity meter and live preview.</p>
+
+          <div class="d-flex flex-column gap-3">
+            <div class="telemetry-ride-card active" data-tel-img="assets/images/25.png" data-tel-badge="Thunder Coaster &bull; 135cm+ &bull; Extreme Steel Loops">
+              <div class="d-flex justify-content-between align-items-center small mb-2">
+                <span class="fw-semibold"><i class="bi bi-lightning-charge-fill text-aqua me-1"></i> Thunder Coaster</span>
+                <span class="badge bg-aqua rounded-pill">96% Thrill</span>
+              </div>
+              <div class="spec-meter-track"><div class="spec-meter-fill" style="width: 96%;"></div></div>
+            </div>
+            <div class="telemetry-ride-card" data-tel-img="assets/images/49.jpg" data-tel-badge="Stratosphere Drop &bull; 130cm+ &bull; Magnetic Freefall">
+              <div class="d-flex justify-content-between align-items-center small mb-2">
+                <span class="fw-semibold"><i class="bi bi-arrow-down-up text-aqua me-1"></i> Stratosphere Drop</span>
+                <span class="badge bg-aqua rounded-pill">92% Freefall</span>
+              </div>
+              <div class="spec-meter-track"><div class="spec-meter-fill" style="width: 92%;"></div></div>
+            </div>
+            <div class="telemetry-ride-card" data-tel-img="assets/images/58.jpg" data-tel-badge="Aqua Tornado &bull; 115cm+ &bull; Multi-Lane Water Slides">
+              <div class="d-flex justify-content-between align-items-center small mb-2">
+                <span class="fw-semibold"><i class="bi bi-water text-aqua me-1"></i> Aqua Tornado</span>
+                <span class="badge bg-aqua rounded-pill">84% Slide Speed</span>
+              </div>
+              <div class="spec-meter-track"><div class="spec-meter-fill" style="width: 84%;"></div></div>
+            </div>
+            <div class="telemetry-ride-card" data-tel-img="assets/images/28.jpg" data-tel-badge="Splash Mountain &bull; 120cm+ &bull; Tidal Water Coaster">
+              <div class="d-flex justify-content-between align-items-center small mb-2">
+                <span class="fw-semibold"><i class="bi bi-tsunami text-aqua me-1"></i> Splash Mountain</span>
+                <span class="badge bg-aqua rounded-pill">88% Splash Impact</span>
+              </div>
+              <div class="spec-meter-track"><div class="spec-meter-fill" style="width: 88%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNIQUE SECTION 03 &mdash; BOARDING PASS & PARK COMFORT BENTO -->
+  <section id="rider-essentials" class="section-pad bg-surface-alt">
+    <div class="container">
+      <div class="row align-items-stretch g-4 reveal-on-scroll">
+        <div class="col-lg-5">
+          <div class="position-relative rounded-4 overflow-hidden shadow-lg h-100 d-flex flex-column justify-content-end p-4 text-white" style="min-height: 360px; border: 2px solid rgba(19, 184, 213, 0.35);">
+            <img src="assets/images/31.jpg" alt="AQUAVISTA PARK twilight rides" class="position-absolute top-0 start-0 w-100 h-100" style="object-fit: cover; z-index: 0;">
+            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(to top, rgba(16, 36, 58, 0.95) 20%, rgba(16, 36, 58, 0.35) 100%); z-index: 1;"></div>
+            <div class="position-relative" style="z-index: 2;">
+              <span class="badge bg-aqua rounded-pill mb-2 px-3 py-2"><i class="bi bi-ticket-perforated-fill me-1"></i> Digital Boarding Hub</span>
+              <h2 class="h3 text-white mb-2">Everything Ready for Smooth Boarding</h2>
+              <p class="small text-white-50 mb-3">Tap your digital wristband for lockers, express ride lanes, and shaded resort lounges.</p>
+              <a href="tickets.html" class="btn btn-aqua">Get Passes <i class="bi bi-arrow-right rtl-flip"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 d-flex flex-column gap-4">
+          <div class="dashboard-stat-card d-flex align-items-center gap-4 flex-wrap flex-sm-nowrap" style="border-inline-start: 4px solid var(--aqua);">
+            <div class="rounded-circle d-grid flex-shrink-0" style="width: 56px; height: 56px; place-items: center; background: rgba(19, 184, 213, 0.14); color: var(--aqua); font-size: 1.5rem;">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <div class="flex-grow-1">
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-1 flex-wrap">
+                <h3 class="h5 mb-0">Priority Ride Lanes</h3>
+                <span class="badge bg-aqua rounded-pill">All-Access Perk</span>
+              </div>
+              <p class="small text-muted-custom mb-3">Skip standard queues with dedicated express boarding lanes on flagship coasters and water towers.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 flex-grow-1">
+            <div class="col-sm-6">
+              <div class="dashboard-stat-card h-100" style="border-top: 3px solid var(--aqua);">
+                <div class="rounded-circle d-grid mb-3" style="width: 46px; height: 46px; place-items: center; background: rgba(19, 184, 213, 0.14); color: var(--aqua); font-size: 1.25rem;">
+                  <i class="bi bi-lock-fill"></i>
+                </div>
+                <h3 class="h5 mb-2">Wristband Lockers</h3>
+                <p class="small text-muted-custom mb-3">Tap-to-open digital lockers beside every major coaster and water slide.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+            <div class="col-sm-6">
+              <div class="dashboard-stat-card h-100" style="border-top: 3px solid var(--aqua);">
+                <div class="rounded-circle d-grid mb-3" style="width: 46px; height: 46px; place-items: center; background: rgba(19, 184, 213, 0.14); color: var(--aqua); font-size: 1.25rem;">
+                  <i class="bi bi-umbrella-fill"></i>
+                </div>
+                <h3 class="h5 mb-2">Shaded Rest Plazas</h3>
+                <p class="small text-muted-custom mb-3">Cooling mist zones, hydration stations, and family seating between rides.</p>
+              <div class="d-flex align-items-center justify-content-between pt-3 mt-auto border-top border-secondary-subtle">
+                <span class="small fw-semibold text-aqua">Ride Details <i class="bi bi-info-circle ms-1"></i></span>
+                <a href="tickets.html" class="btn btn-aqua btn-sm px-3 py-1" onclick="event.stopPropagation();">Book Pass <i class="bi bi-arrow-right rtl-flip"></i></a>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA BANNER -->
+  <section class="final-cta-banner">
+    <img src="assets/images/27.jpg" alt="Aerial view of AQUAVISTA PARK coasters" class="cta-bg-img">
+    <div class="final-cta-overlay"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="col-lg-7">
+        <span class="section-eyebrow"><i class="bi bi-lightning-fill"></i> Ready for Thrills?</span>
+        <h2 class="display-4 text-white mb-3">Your Next Ride Awaits at AQUAVISTA</h2>
+        <p class="lead text-white-50 mb-4">Grab a Day Pass, Water Park Pass, or All-Access Adventure Pass for instant entry.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="tickets.html" class="btn btn-aqua btn-lg">Get Your Tickets <i class="bi bi-arrow-right rtl-flip"></i></a>
+          <a href="about.html" class="btn btn-outline-glass btn-lg">About the Park</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer-contact" class="aquavista-footer">
+    <div class="container">
+      <div class="row g-4 pb-5 border-bottom border-secondary-subtle">
+        <div class="col-lg-4">
+          <a class="brand-logo mb-3" href="index.html">
+            <span class="brand-icon-wrap" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13.5A7 7 0 0 1 19 13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M12 6.5V4.5M7.2 8.5L5.8 7.1M16.8 8.5L18.2 7.1" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M2.5 16.5C5.2 14.3 7.8 18.7 10.5 16.5C13.2 14.3 15.8 18.7 18.5 16.5C20 15.3 21 15.8 21.5 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4.5 20C6.8 18.4 9.2 21.6 11.5 20C13.8 18.4 16.2 21.6 19.5 20" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+            <span>AQUAVISTA <span class="text-aqua">PARK</span></span>
+          </a>
+          <p class="small text-secondary mb-3">
+            An international amusement park and tropical water resort uniting world-class coasters, family rides, and aquatic adventures.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-pill" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-pill" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-pill" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-pill" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h5">Quick Links</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="tickets.html">Tickets &amp; Passes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h5">Attractions</h3>
+          <ul class="list-unstyled">
+            <li><a href="rides.html">All Rides &amp; Slides</a></li>
+            <li><a href="index.html#featured-attractions">Thunder Coaster</a></li>
+            <li><a href="index.html#water-park">Aqua Tornado</a></li>
+            <li><a href="index.html#thrill-rides">Stratosphere Drop</a></li>
+            <li><a href="dashboard.html">Visitor Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h3 class="h5">Visitor Info &amp; Newsletter</h3>
+          <p class="small text-secondary mb-2"><i class="bi bi-geo-alt text-aqua me-1"></i> 100 Ocean Crest Blvd, Marina Bay</p>
+          <p class="small text-secondary mb-3"><i class="bi bi-envelope text-aqua me-1"></i> hello@aquavistapark.example</p>
+          <form class="footer-newsletter-form d-flex gap-2">
+            <input type="email" class="form-control form-control-sm" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-aqua btn-sm px-3">Join</button>
+          </form>
+          <small class="text-aqua d-none newsletter-feedback mt-2 d-block"></small>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center pt-4 small text-secondary gap-2">
+        <span>&copy; 2026 AQUAVISTA PARK. All rights reserved.</span>
+        <span>AQUAVISTA PARK &bull; Amusement &amp; Water Resort</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ATTRACTION DETAIL MODAL -->
+  <div class="modal fade" id="attractionDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 overflow-hidden border-0" style="background: var(--bg-surface); color: var(--text-primary);">
+        <img id="attractionModalImg" src="" alt="" style="height: 230px; width: 100%; object-fit: cover;">
+        <div class="modal-body p-4">
+          <span id="attractionModalCategory" class="badge bg-aqua mb-2"></span>
+          <h2 id="attractionModalTitle" class="h4 fw-bold mb-2"></h2>
+          <p id="attractionModalDesc" class="text-muted-custom mb-3"></p>
+          <div class="p-3 rounded-3 small fw-semibold" style="background: var(--bg-surface-alt);" id="attractionModalStats"></div>
+        </div>
+        <div class="modal-footer border-0 pt-0 px-4 pb-4">
+          <button type="button" class="btn btn-outline-navy" data-bs-dismiss="modal">Close</button>
+          <a href="tickets.html" class="btn btn-aqua">Book Pass</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

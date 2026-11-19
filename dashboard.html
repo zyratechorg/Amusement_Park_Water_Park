@@ -1,0 +1,611 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visitor Hub &mdash; AQUAVISTA PARK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="dash-shell">
+    <!-- DESKTOP SIDEBAR -->
+    <aside class="dash-sidebar" aria-label="Visitor Hub Navigation">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-icon-wrap" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13.5A7 7 0 0 1 19 13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF"/>
+            <path d="M12 6.5V4.5M7.2 8.5L5.8 7.1M16.8 8.5L18.2 7.1" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M2.5 16.5C5.2 14.3 7.8 18.7 10.5 16.5C13.2 14.3 15.8 18.7 18.5 16.5C20 15.3 21 15.8 21.5 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4.5 20C6.8 18.4 9.2 21.6 11.5 20C13.8 18.4 16.2 21.6 19.5 20" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>AQUAVISTA <span class="text-aqua">PARK</span></span>
+      </a>
+
+      <nav class="dash-nav-list">
+        <button type="button" class="dash-nav-btn active" data-dash-tab="overview">
+          <i class="bi bi-grid-1x2-fill"></i> Overview
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="tickets">
+          <i class="bi bi-ticket-perforated-fill"></i> Buy Tickets
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="passes">
+          <i class="bi bi-qr-code-scan"></i> View Passes
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="group">
+          <i class="bi bi-people-fill"></i> Book Group Visit
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="profile">
+          <i class="bi bi-person-gear"></i> Profile
+        </button>
+      </nav>
+
+      <div class="pt-3 border-top border-secondary-subtle">
+        <div class="d-grid">
+          <a href="index.html" class="btn btn-outline-glass btn-sm justify-content-center py-2">Logout</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MOBILE OFFCANVAS SIDEBAR -->
+    <div class="offcanvas offcanvas-start bg-navy-dark" tabindex="-1" id="dashMobileSidebar" aria-labelledby="dashMobileLabel">
+      <div class="offcanvas-header border-bottom border-secondary-subtle">
+        <h2 class="h5 text-white mb-0" id="dashMobileLabel">AQUAVISTA VISITOR HUB</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column justify-content-between">
+        <nav class="dash-nav-list mt-0">
+          <button type="button" class="dash-nav-btn active" data-dash-tab="overview"><i class="bi bi-grid-1x2-fill"></i> Overview</button>
+          <button type="button" class="dash-nav-btn" data-dash-tab="tickets"><i class="bi bi-ticket-perforated-fill"></i> Buy Tickets</button>
+          <button type="button" class="dash-nav-btn" data-dash-tab="passes"><i class="bi bi-qr-code-scan"></i> View Passes</button>
+          <button type="button" class="dash-nav-btn" data-dash-tab="group"><i class="bi bi-people-fill"></i> Book Group Visit</button>
+          <button type="button" class="dash-nav-btn" data-dash-tab="profile"><i class="bi bi-person-gear"></i> Profile</button>
+        </nav>
+        <div class="d-grid pt-3 border-top border-secondary-subtle">
+          <a href="index.html" class="btn btn-outline-glass btn-sm justify-content-center">Logout</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="dash-main">
+      <!-- TOP BAR -->
+      <header class="dash-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-outline-navy btn-sm d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#dashMobileSidebar" aria-label="Open menu">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="auth-floating-btn" data-rtl-toggle aria-label="Toggle RTL / LTR" title="Toggle RTL / LTR">
+            <i class="bi bi-arrow-left-right"></i>
+          </button>
+          <button type="button" class="auth-floating-btn" data-theme-toggle aria-label="Toggle theme" title="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button type="button" class="p-0 border-0 bg-transparent" data-dash-jump="profile" aria-label="Open Profile" title="Alex Morgan Profile">
+            <img src="assets/images/13.jpg" alt="Alex Morgan profile" class="rounded-circle" style="width: 38px; height: 38px; object-fit: cover; border: 2px solid var(--aqua);">
+          </button>
+        </div>
+      </header>
+
+      <!-- TAB CONTENT AREA -->
+      <main class="dash-content">
+
+        <!-- PANEL 1: OVERVIEW -->
+        <section data-dash-panel="overview">
+          <div class="mb-4">
+            <h1 class="h3 mb-1">Welcome back, Alex</h1>
+            <p class="small text-muted-custom mb-0">AQUAVISTA PARK &bull; Visitor Pass Portal</p>
+          </div>
+
+          <div class="dash-hub-banner mb-4">
+            <span class="section-eyebrow mb-2"><i class="bi bi-stars"></i> Visitor Hub</span>
+            <h2 class="h3 mb-1">Buy Tickets, View Passes &amp; Plan Group Visits</h2>
+            <p class="small text-muted-custom mb-4">Everything you need to manage your AQUAVISTA PARK rides, water resort entry, and digital QR wristbands.</p>
+
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="dash-step-box">
+                  <div>
+                    <span class="badge bg-aqua rounded-pill mb-2">01 &bull; TICKETING</span>
+                    <h3 class="h5 mb-1">Buy Park Tickets</h3>
+                    <p class="small text-muted-custom mb-3">Select Day Pass, Water Park Pass, or All-Access Adventure bundles for your visit.</p>
+                  </div>
+                  <button type="button" class="btn btn-aqua btn-sm align-self-start" data-dash-jump="tickets">
+                    Buy Tickets <i class="bi bi-arrow-right rtl-flip"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="dash-step-box">
+                  <div>
+                    <span class="badge bg-aqua rounded-pill mb-2">02 &bull; PASSES</span>
+                    <h3 class="h5 mb-1">Digital QR Passes</h3>
+                    <p class="small text-muted-custom mb-3">Inspect upcoming visit dates, visitor counts, and scan-ready gate QR wristbands.</p>
+                  </div>
+                  <button type="button" class="btn btn-outline-navy btn-sm align-self-start" data-dash-jump="passes">
+                    View Passes <i class="bi bi-arrow-right rtl-flip"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="dash-step-box">
+                  <div>
+                    <span class="badge bg-aqua rounded-pill mb-2">03 &bull; GROUPS</span>
+                    <h3 class="h5 mb-1">Book Group Visits</h3>
+                    <p class="small text-muted-custom mb-3">Organize school trips, birthday cabanas, or corporate team outings effortlessly.</p>
+                  </div>
+                  <button type="button" class="btn btn-outline-navy btn-sm align-self-start" data-dash-jump="group">
+                    Plan Group <i class="bi bi-arrow-right rtl-flip"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-4">
+              <div class="dashboard-stat-card">
+                <small class="text-muted-custom">Active Passes</small>
+                <div id="dashActivePassCount" class="display-6 text-aqua mt-1">1</div>
+                <small class="text-muted-custom">Ready for park gate scan</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dashboard-stat-card">
+                <small class="text-muted-custom">Upcoming Visit</small>
+                <div class="display-6 mt-1">Dec 05</div>
+                <small class="text-muted-custom">Park open 9:00 AM &ndash; 10:00 PM</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dashboard-stat-card">
+                <small class="text-muted-custom">Group Visit Requests</small>
+                <div id="dashGroupCount" class="display-6 text-aqua mt-1">0</div>
+                <small class="text-muted-custom">School, birthday &amp; team outings</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="dashboard-stat-card h-100">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h3 class="h5 mb-0">Quick Ticket Access</h3>
+                  <button type="button" class="btn btn-aqua btn-sm" data-dash-jump="tickets">Buy Tickets</button>
+                </div>
+                <p class="small text-muted-custom mb-3">Reserve Day Passes, Water Park Passes, or All-Access Adventure Passes and view them immediately under View Passes.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="btn btn-outline-navy btn-sm" data-book-ticket="Day Pass" data-book-price="49">Day Pass ($49)</button>
+                  <button type="button" class="btn btn-outline-navy btn-sm" data-book-ticket="Water Park Pass" data-book-price="45">Water Pass ($45)</button>
+                  <button type="button" class="btn btn-outline-navy btn-sm" data-book-ticket="All-Access Adventure Pass" data-book-price="79">All-Access ($79)</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="dashboard-stat-card h-100">
+                <h3 class="h5 mb-2">Planning a Group Trip?</h3>
+                <p class="small text-muted-custom mb-3">Book group admission for 10+ visitors with dedicated check-in and reserved dining.</p>
+                <button type="button" class="btn btn-aqua btn-sm" data-dash-jump="group">Book Group Visit <i class="bi bi-arrow-right rtl-flip"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-stat-card mt-4">
+            <h3 class="h5 mb-3">Today&rsquo;s Park Hours &amp; Live Zone Status</h3>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="p-3 rounded-4 border" style="background: var(--bg-surface-alt);">
+                  <span class="badge bg-aqua rounded-pill mb-2">Open Now</span>
+                  <h4 class="h6 mb-1">Amusement Park &amp; Coasters</h4>
+                  <small class="text-muted-custom">9:00 AM &ndash; 10:00 PM</small>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 rounded-4 border" style="background: var(--bg-surface-alt);">
+                  <span class="badge bg-aqua rounded-pill mb-2">Open Now</span>
+                  <h4 class="h6 mb-1">Tropical Water Resort</h4>
+                  <small class="text-muted-custom">10:00 AM &ndash; 7:00 PM</small>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 rounded-4 border" style="background: var(--bg-surface-alt);">
+                  <span class="badge bg-aqua rounded-pill mb-2">Tonight</span>
+                  <h4 class="h6 mb-1">Evening Lights &amp; Sky Wheel</h4>
+                  <small class="text-muted-custom">6:30 PM &ndash; 10:00 PM</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 2: BUY PARK TICKETS -->
+        <section data-dash-panel="tickets" class="d-none">
+          <div class="dashboard-stat-card mb-4">
+            <h2 class="h4 mb-1">Buy Park Tickets</h2>
+            <p class="small text-muted-custom mb-0">Select any pass below to configure visitor count, visit date, and add it to your Digital QR Passes.</p>
+          </div>
+          <div class="row g-4 mb-4">
+            <div class="col-md-4">
+              <div class="ticket-split-card">
+                <div class="ticket-split-top">
+                  <span class="badge bg-aqua mb-2">Amusement Rides</span>
+                  <h3 class="h4 text-white mb-1">Day Pass</h3>
+                  <p class="small text-white-50 mb-3">All theme park coasters &amp; family zones.</p>
+                  <div class="ticket-price-tag">$49 <small class="fs-6 text-white-50">/ guest</small></div>
+                </div>
+                <div class="ticket-split-body">
+                  <ul class="ticket-perks flex-grow-1">
+                    <li><i class="bi bi-check-circle-fill"></i> Unlimited Coasters &amp; Thrill Rides</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Family Rides &amp; Carousel Access</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Evening Light Show Entry</li>
+                  </ul>
+                  <button type="button" class="btn btn-aqua w-100 justify-content-center mt-auto" data-book-ticket="Day Pass" data-book-price="49">Reserve Day Pass</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ticket-split-card is-featured">
+                <div class="ticket-split-top featured-pass">
+                  <span class="badge bg-white text-dark mb-2">Most Popular</span>
+                  <h3 class="h4 text-white mb-1">All-Access Pass</h3>
+                  <p class="small text-white-50 mb-3">Both Amusement Park &amp; Water Resort.</p>
+                  <div class="ticket-price-tag">$79 <small class="fs-6 text-white-50">/ guest</small></div>
+                </div>
+                <div class="ticket-split-body">
+                  <ul class="ticket-perks flex-grow-1">
+                    <li><i class="bi bi-check-circle-fill"></i> Both Theme Park &amp; Water Park Entry</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Priority Ride Boarding Lanes</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Complimentary Digital Locker</li>
+                  </ul>
+                  <button type="button" class="btn btn-aqua w-100 justify-content-center mt-auto" data-book-ticket="All-Access Adventure Pass" data-book-price="79">Reserve All-Access</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ticket-split-card">
+                <div class="ticket-split-top">
+                  <span class="badge bg-aqua mb-2">Splash Resort</span>
+                  <h3 class="h4 text-white mb-1">Water Park Pass</h3>
+                  <p class="small text-white-50 mb-3">Wave pools, lazy river &amp; giant slides.</p>
+                  <div class="ticket-price-tag">$45 <small class="fs-6 text-white-50">/ guest</small></div>
+                </div>
+                <div class="ticket-split-body">
+                  <ul class="ticket-perks flex-grow-1">
+                    <li><i class="bi bi-check-circle-fill"></i> Giant Slides &amp; Multi-Lane Racers</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Wave Pool &amp; Tropical Lazy River</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Kids Splash Playground Access</li>
+                  </ul>
+                  <button type="button" class="btn btn-aqua w-100 justify-content-center mt-auto" data-book-ticket="Water Park Pass" data-book-price="45">Reserve Water Pass</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-stat-card">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+              <div>
+                <h3 class="h5 mb-0">Optional Resort Add-Ons</h3>
+                <small class="text-muted-custom">Tap to preview add-on upgrades for your visit.</small>
+              </div>
+              <span id="addonTotalBadge" class="badge bg-aqua rounded-pill px-3 py-2">1 Selected (+$65)</span>
+            </div>
+            <div class="row g-3">
+              <div class="col-sm-6 col-xl-3">
+                <div class="addon-toggle-card is-selected" data-addon-price="65">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="addon-icon-circle"><i class="bi bi-house-heart-fill"></i></span>
+                      <span class="badge bg-aqua rounded-pill addon-status">Added</span>
+                    </div>
+                    <h4 class="h6 mb-1">Family Cabana</h4>
+                  </div>
+                  <strong class="text-aqua">+$65 / day</strong>
+                </div>
+              </div>
+              <div class="col-sm-6 col-xl-3">
+                <div class="addon-toggle-card" data-addon-price="25">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="addon-icon-circle"><i class="bi bi-cup-straw"></i></span>
+                      <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                    </div>
+                    <h4 class="h6 mb-1">All-Day Dining</h4>
+                  </div>
+                  <strong class="text-aqua">+$25 / guest</strong>
+                </div>
+              </div>
+              <div class="col-sm-6 col-xl-3">
+                <div class="addon-toggle-card" data-addon-price="19">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="addon-icon-circle"><i class="bi bi-camera-fill"></i></span>
+                      <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                    </div>
+                    <h4 class="h6 mb-1">Photo Pass</h4>
+                  </div>
+                  <strong class="text-aqua">+$19 / group</strong>
+                </div>
+              </div>
+              <div class="col-sm-6 col-xl-3">
+                <div class="addon-toggle-card" data-addon-price="12">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="addon-icon-circle"><i class="bi bi-lock-fill"></i></span>
+                      <span class="badge bg-aqua rounded-pill addon-status">Add</span>
+                    </div>
+                    <h4 class="h6 mb-1">Locker Bundle</h4>
+                  </div>
+                  <strong class="text-aqua">+$12 / day</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 3: DIGITAL QR PASSES -->
+        <section data-dash-panel="passes" class="d-none">
+          <div class="dashboard-stat-card mb-4">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+              <div>
+                <h2 class="h4 mb-1"><i class="bi bi-qr-code-scan text-aqua me-2"></i>My Digital QR Passes</h2>
+                <p class="small text-muted-custom mb-0">Scan at the main plaza gate or wristband locker kiosks.</p>
+              </div>
+              <button type="button" class="btn btn-aqua btn-sm" data-book-ticket="All-Access Adventure Pass" data-book-price="79">+ Add Pass</button>
+            </div>
+            <div id="dashboardPassList"></div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-5">
+              <div class="dashboard-stat-card text-center h-100">
+                <div class="mx-auto mb-3 rounded-4 d-grid" style="width: 110px; height: 110px; place-items: center; background: var(--bg-surface-alt); border: 2px solid var(--aqua);">
+                  <i class="bi bi-qr-code text-aqua" style="font-size: 3.5rem;"></i>
+                </div>
+                <h3 class="h5 mb-1">Gate Scan Wristband</h3>
+                <p class="small text-muted-custom mb-2">Code: <strong>AVP-1042-QR</strong></p>
+                <span class="badge bg-aqua rounded-pill px-3 py-2">Gate Ready</span>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div class="dashboard-stat-card h-100">
+                <h3 class="h5 mb-3">Quick Entry Guidelines</h3>
+                <ul class="list-unstyled small text-muted-custom mb-0">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Present your QR code at the Main Ocean Plaza turnstiles.</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Tap your wristband at any Water Park locker kiosk for instant storage.</li>
+                  <li class="mb-0"><i class="bi bi-check-circle-fill text-aqua me-2"></i> Same-day re-entry is included across both parks with All-Access Passes.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 4: BOOK GROUP VISIT -->
+        <section data-dash-panel="group" class="d-none" id="group-booking">
+          <div class="dashboard-stat-card mb-4">
+            <h2 class="h4 mb-1"><i class="bi bi-people-fill text-aqua me-2"></i>Book a Group Visit</h2>
+            <p class="small text-muted-custom mb-4">School trips, birthday celebrations, corporate outings, and family reunions (10+ guests).</p>
+            <form id="groupVisitForm" class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Group Type</label>
+                <select class="form-select" required>
+                  <option value="School Trip">School Trip</option>
+                  <option value="Birthday Celebration">Birthday Celebration</option>
+                  <option value="Corporate Outing">Corporate Outing</option>
+                  <option value="Family Reunion">Family Reunion</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Estimated Guests</label>
+                <input type="number" class="form-control" value="20" min="10" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Preferred Date</label>
+                <input type="date" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Organizer Email</label>
+                <input type="email" class="form-control" placeholder="organizer@example.com" required>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-aqua">Submit Group Request</button>
+              </div>
+              <div id="groupVisitAlert" class="col-12 d-none">
+                <div class="alert alert-info mb-0">Group inquiry prepared! Our group coordinator team will follow up via email.</div>
+              </div>
+            </form>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="dashboard-stat-card h-100" style="border-top: 3px solid var(--aqua);">
+                <span class="badge bg-aqua rounded-pill mb-2">15+ Guests</span>
+                <h3 class="h5 mb-1">School &amp; Youth Trips</h3>
+                <p class="small text-muted-custom mb-0">Guided check-in, chaperoned ride zones, and lunch meal vouchers.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dashboard-stat-card h-100" style="border-top: 3px solid var(--aqua);">
+                <span class="badge bg-aqua rounded-pill mb-2">10+ Guests</span>
+                <h3 class="h5 mb-1">Birthday Parties</h3>
+                <p class="small text-muted-custom mb-0">Reserved lakeside cabana, cake table setup, and priority coaster passes.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dashboard-stat-card h-100" style="border-top: 3px solid var(--aqua);">
+                <span class="badge bg-aqua rounded-pill mb-2">25+ Guests</span>
+                <h3 class="h5 mb-1">Corporate &amp; Family Days</h3>
+                <p class="small text-muted-custom mb-0">Dedicated pavilion seating, all-day dining bands, and custom schedules.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 5: SAVED RIDES -->
+        <section data-dash-panel="rides" class="d-none">
+          <div class="dashboard-stat-card mb-4">
+            <h2 class="h4 mb-1">Saved Favorite Rides</h2>
+            <p class="small text-muted-custom mb-0">Your bookmarked roller coasters and water attractions for your next visit.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+              <div class="ride-catalog-card">
+                <img src="assets/images/25.png" alt="Thunder Coaster">
+                <div class="p-3">
+                  <span class="badge bg-aqua mb-2">Thrill</span>
+                  <h3 class="h6 mb-1">Thunder Coaster</h3>
+                  <a href="rides.html" class="small text-aqua">View Ride &rarr;</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <div class="ride-catalog-card">
+                <img src="assets/images/58.jpg" alt="Aqua Tornado">
+                <div class="p-3">
+                  <span class="badge bg-aqua mb-2">Water Park</span>
+                  <h3 class="h6 mb-1">Aqua Tornado</h3>
+                  <a href="rides.html" class="small text-aqua">View Ride &rarr;</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <div class="ride-catalog-card">
+                <img src="assets/images/59.jpg" alt="Ocean Wave Pool">
+                <div class="p-3">
+                  <span class="badge bg-aqua mb-2">Water Park</span>
+                  <h3 class="h6 mb-1">Ocean Wave Pool</h3>
+                  <a href="rides.html" class="small text-aqua">View Ride &rarr;</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <div class="ride-catalog-card">
+                <img src="assets/images/66.jpg" alt="Sky Wheel by Night">
+                <div class="p-3">
+                  <span class="badge bg-aqua mb-2">Night Lights</span>
+                  <h3 class="h6 mb-1">Sky Wheel by Night</h3>
+                  <a href="rides.html" class="small text-aqua">View Ride &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 6: PROFILE SETTINGS -->
+        <section data-dash-panel="profile" class="d-none">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="dashboard-stat-card h-100">
+                <h2 class="h4 mb-1">Profile Settings</h2>
+                <p class="small text-muted-custom mb-4">Manage your visitor details and park preference defaults.</p>
+                <form id="dashProfileForm" class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold">Full Name</label>
+                    <input type="text" class="form-control" value="Alex Morgan" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold">Email Address</label>
+                    <input type="email" class="form-control" value="alex@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold">Favorite Park Zone</label>
+                    <select class="form-select">
+                      <option>All-Access (Theme + Water)</option>
+                      <option>Thrill Coasters Zone</option>
+                      <option>Tropical Water Resort</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold">Mobile Contact</label>
+                    <input type="tel" class="form-control" value="+1 (555) 010-2400">
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-aqua">Save Preferences</button>
+                  </div>
+                  <div id="dashProfileAlert" class="col-12 d-none">
+                    <div class="alert alert-info mb-0">Profile preferences updated for this session.</div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="dashboard-stat-card h-100">
+                <h3 class="h5 mb-3">Notification &amp; Pass Alerts</h3>
+                <div class="form-check form-switch mb-3">
+                  <input class="form-check-input" type="checkbox" id="prefRideSms" checked>
+                  <label class="form-check-label small" for="prefRideSms">Night Light Show &amp; Parade Reminders</label>
+                </div>
+                <div class="form-check form-switch mb-3">
+                  <input class="form-check-input" type="checkbox" id="prefQrEmail" checked>
+                  <label class="form-check-label small" for="prefQrEmail">Email Digital QR Pass Receipts</label>
+                </div>
+                <div class="form-check form-switch mb-4">
+                  <input class="form-check-input" type="checkbox" id="prefRainCheck">
+                  <label class="form-check-label small" for="prefRainCheck">Weather Rain-Check Alerts</label>
+                </div>
+                <a href="tickets.html" class="btn btn-outline-navy btn-sm">Explore All Passes</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- TICKET BOOKING MODAL -->
+  <div class="modal fade" id="ticketBookingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0" style="background: var(--bg-surface); color: var(--text-primary);">
+        <div class="modal-header border-bottom border-secondary-subtle">
+          <h3 class="modal-title h5 fw-bold">Booking Summary</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="ticketBookingForm">
+          <div class="modal-body p-4">
+            <input type="hidden" id="bookingUnitPrice" value="49">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Selected Ticket Package</label>
+              <input type="text" id="bookingTicketType" class="form-control" readonly>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="bookingQuantity" class="form-label fw-semibold">Visitors</label>
+                <input type="number" id="bookingQuantity" class="form-control" value="2" min="1" max="20" required>
+              </div>
+              <div class="col-6">
+                <label for="bookingDate" class="form-label fw-semibold">Visit Date</label>
+                <input type="date" id="bookingDate" class="form-control" required>
+              </div>
+            </div>
+            <div class="p-3 rounded-3 d-flex justify-content-between align-items-center" style="background: var(--bg-surface-alt);">
+              <span class="fw-semibold">Estimated Total:</span>
+              <strong id="bookingTotalEstimate" class="text-aqua fs-5">$98</strong>
+            </div>
+            <div id="bookingConfirmAlert" class="alert alert-info mt-3 d-none mb-0">
+              Reservation added to <strong>Digital QR Passes</strong>!
+            </div>
+          </div>
+          <div class="modal-footer border-0 pt-0 px-4 pb-4">
+            <button type="button" class="btn btn-outline-navy" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-aqua">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
